@@ -1,6 +1,6 @@
 # Welcome to the ML-Matching wiki!
 
-Note: Paths in all scripts are relative paths relative to the directory where the scripts are. This means all scripts has to been run in its own directory. This can make scripts ready to run for everyone without any modification.
+**Note**: Paths in all scripts are relative paths relative to the directory where the scripts are. This means all scripts has to been run in its own directory. This can make scripts ready to run for everyone without any modification.
 
 Step1: Generate PDB and mol2 files for each residue/compound in CGENFF force field.
 After cloning the repository, change directory to ML-Matching/scripts/ and run the following command.
