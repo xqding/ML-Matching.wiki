@@ -4,7 +4,7 @@
 
 **Step1: Generate PDB and mol2 files for each residue/compound in CGENFF force field.**  
 After cloning the repository, change directory to ML-Matching/scripts/ and run the following command.  
-_charmm < makePdbFromCGENFF.inp_  
+`charmm < makePdbFromCGENFF.inp_`  
 This command will make a new directory ML-Matching/structures/ where the PDB and mol2 files are.
 
 **Step2: Extract partial charge and atom type for each residue/compound.**  
