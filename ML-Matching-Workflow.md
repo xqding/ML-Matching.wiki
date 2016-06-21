@@ -10,3 +10,6 @@ This command will make a new directory ML-Matching/structures/ where the PDB and
 **Step2: Extract partial charge and atom type for each residue/compound.**  
 `bash getChargeTypeMol2.sh`  
 This will make file chargeOnly.txt and typeOnly.txt for each residue. The charge and type are in the same order as atoms in mol2 file.
+
+**Step3: Python functions for reading mol2 files and parameter file**  
+You can call these functions in python after you import them.
